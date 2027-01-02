@@ -1,9 +1,83 @@
 <html>
   <title>About Me</title>
+  <style>
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    .fade-in { 
+      animation: fadeIn 75ms ease-in;
+    }
+    .container {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+    }
+    .container img {
+      width: 300px;
+      height: 300px;
+    }
+    .my_second_photo {
+      width: 50px;
+      height: 50px;
+      margin-left: 100px;
+      margin-top: 30px;
+    }
+    .card-contain{
+      display:flex;
+      flex-wrap:wrap;
+      gap: 20px;  
+      justify-content: center;
+      margin: 30px auto;
+    }
+    .card{
+      font-family: 'Georgia', serif;
+      color: darkgrey;
+      background-color:#0404f7;         
+      color:yellow;
+      width: 300px;
+      min-height: 80px;
+      box-sizing: border-box;
+      height: auto;
+      padding: 20px;
+      border-radius:12px;
+      border:1px solid blue;  
+      transition: 0.3s;
+    }
+    .card-hover{
+      transform:translateY(-5px);
+      background-color: #0222a2;
+    }
+    .card-link{
+      text-decoration: none;
+      color: inherit; 
+    }
+    .title {
+      text-align: center;
+    } 
+    .introduction {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 30px
+    } 
+
+  </style>
     <head> 
-      Here more about me. 
+      <h1 class ="fade-in title"> Here is more about me. </h1> 
     </head>
     <body>
-      My name is Godakshya Deep Sedai. I am a student studying at Kathmandu,Nepal.<br> I study A levels and I am 16 years old. I am a new coder and I am learning to code.<br> I am learning to code websites, games and apps. I know some python and HTML and CSS. <br> I also am learning more about python,HTML,CSS and have started to learn Godot and JavaScript.<br> Within sometime I hope to learn the amount I need to deliver the best of best results. 
-
+      <div class = "fade-in card">
+        <h2> More about my pesrnoal life</h2>
+        <h4> I am currently 16 years old and I study A levels second year in my college. 
+           I currently live in Kathmandu,Nepal and am a proud citizen of Nepal. </h4>
+      </div>
+      <div class = "fade-in card">
+        <h2> My coding knowlegde and experience</h2>
+        <h4>  I currently do not have any formal coding experience,but I am willing to learn and will improve very soon. You can also check my projects tab to see what I have made so far.</h4>
+      </div>
+      <div class = "fade-in card">
+        <h2>What I am planning to code in and learn</h2>
+        <h4> I am learning Python, HTML, CSS, JavaScript and Godot. I have some exprerience with python, HTML and CSS and I will learn more about them alongside Godot and JavaScript.</h4>    
+      </body>
 </html>
